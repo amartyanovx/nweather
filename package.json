@@ -52,7 +52,7 @@
     "@types/react-dom": "^19.3.0",
     "babel-jest": "^30.5.2",
     "drizzle-kit": "^0.31.11",
-    "fallow": "3.43.2",
+    "fallow": "3.52.0",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "oxlint": "^1.90.0",
